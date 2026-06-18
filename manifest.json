@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Neon Glassmorphic New Tab",
+  "version": "1.0.0",
+  "description": "A premium, neon glassmorphic New Tab page featuring customizable shortcuts, active Google Search, and voice input.",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "permissions": [
+    "storage"
+  ]
+}
